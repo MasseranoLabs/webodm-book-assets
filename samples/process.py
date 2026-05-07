@@ -1,5 +1,5 @@
 import glob
-from pyodm import Node, exceptions
+from pyodx import Node, exceptions
 
 node = Node("localhost", 3000)
 
@@ -33,5 +33,5 @@ try:
 
 except exceptions.NodeConnectionError as e:
     print("Cannot connect: %s" % e)
-except exceptions.OdmError as e:
+except exceptions.GenericError as e:
     print("Error: %s" % e)

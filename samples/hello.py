@@ -1,4 +1,4 @@
-from pyodm import Node, exceptions
+from pyodx import Node, exceptions
 
 node = Node('localhost', 3000)
 try:
